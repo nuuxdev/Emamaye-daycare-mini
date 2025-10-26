@@ -1,6 +1,6 @@
 'use client';
 
-import { Section, Cell, Image, List } from '@telegram-apps/telegram-ui';
+import { Section, Cell, Image, List, FileInput } from '@telegram-apps/telegram-ui';
 import { useTranslations } from 'next-intl';
 
 import { Link } from '@/components/Link/Link';
@@ -56,6 +56,11 @@ export default function Home() {
         </Section>
         <Section header={t('header')} footer={t('footer')}>
           <LocaleSwitcher />
+          <FileInput
+           label="Imagee"
+           multiple
+           onChange={function noRefCheck(){}}
+          />
         </Section>
       </List>
     </Page>
